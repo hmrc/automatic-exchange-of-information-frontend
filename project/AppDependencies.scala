@@ -2,12 +2,12 @@ import sbt.*
 
 object AppDependencies {
 
-  val bootStrapVersion = "10.7.0"
+  val bootStrapVersion = "10.10.0"
   val playVersion      = "play-30"
 
   val compile = Seq(
     play.sbt.PlayImport.ws,
-    "uk.gov.hmrc" %% s"play-frontend-hmrc-$playVersion"            % "13.9.0",
+    "uk.gov.hmrc" %% s"play-frontend-hmrc-$playVersion"            % "13.19.0",
     "uk.gov.hmrc" %% s"play-conditional-form-mapping-$playVersion" % "3.5.0",
     "uk.gov.hmrc" %% s"bootstrap-frontend-$playVersion"            % bootStrapVersion
   )
